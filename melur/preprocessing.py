@@ -13,9 +13,9 @@ def clean(text, *, mode="None", custom="", minimum=1, lower=True, spaces=True,
     if lower:
         text = text.lower()
     if urls:
-        text = re.sub(r"(?i)\b(?:https?://|www\.)\S+", " ", text)
+        text = re.sub(r"(?i)\b(?:https?://|www\.)[^\s,;<>\"()\[\]，；]+", " ", text)
     if emails:
-        text = re.sub(r"(?<!\S)\S+@\S+\.\S+", " ", text)
+        text = re.sub(r"(?<![\w.%+-])[\w.%+-]+@[\w-]+(?:\.[\w-]+)+", " ", text)
     if numbers:
         text = re.sub(r"\d+", " ", text)
     if emojis:

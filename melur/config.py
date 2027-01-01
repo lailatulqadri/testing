@@ -11,3 +11,4 @@ MODES = {"None": frozenset(), "Malay": STOPWORDS["ms"], "English": STOPWORDS["en
 MAX_BYTES = 10_000_000
 MAX_ROWS = 50_000
 MAX_TOKENS = 400_000
+VERSION = "1.0.1-rc1"
