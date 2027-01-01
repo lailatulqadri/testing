@@ -1,0 +1,501 @@
+review_id,language,review_text
+R001,Mixed,Barang saya sampai on time. Packaging kemas.
+R002,Malay,Bungkusan saya agak mahal. Terima kasih!
+R003,Mixed,Barang saya lambat sampai. Seller baik.
+R004,Malay,Barang ini sampai awal. Saya akan beli lagi.
+R005,Malay,Barang ini rosak sedikit. Saya akan beli lagi.
+R006,Mixed,Hadiah ini looks good. Seller baik.
+R007,Mixed,Parcel saya sampai on time. Will beli lagi.
+R008,Mixed,Hadiah ini okay saja. Packaging kemas.
+R009,Malay,Bungkusan saya sangat baik. Terima kasih!
+R010,Malay,Produk ini sampai awal. Harga RM25.
+R011,English,This product arrived early. Worth RM25.
+R012,Mixed,Barang saya sangat nice. Thanks ya!
+R013,Mixed,Parcel saya lambat sampai. Packaging kemas.
+R014,Mixed,Order ini sampai on time. Thanks ya!
+R015,Mixed,Order ini okay saja. Thanks ya!
+R016,Malay,Barang ini kurang memuaskan. Harga RM25.
+R017,English,This product was excellent. Great service.
+R018,English,The package was damaged. Thank you!
+R019,Mixed,Order ini lambat sampai. Will beli lagi.
+R020,Malay,Produk ini kurang memuaskan. Harga RM25.
+R021,Mixed,Order ini okay saja. Thanks ya!
+R022,Malay,Barang ini sangat baik. Anak-anak suka 😊
+R023,English,My order was excellent. I'm satisfied.
+R024,Mixed,Parcel saya looks good. Seller baik.
+R025,English,The replacement was excellent. Great service.
+R026,Malay,Bungkusan saya rosak sedikit. Sila hubungi saya.
+R027,English,The replacement arrived late. Worth RM25.
+R028,English,The package was excellent. I'm satisfied.
+R029,English,My order arrived early. Thank you! https://example.org
+R030,Malay,Bungkusan saya kurang memuaskan. Sila hubungi saya.
+R031,Malay,Produk ini kurang memuaskan. Sila hubungi saya.
+R032,English,This product arrived late. Thank you!
+R033,Mixed,Barang saya lambat sampai. Packaging kemas.
+R034,Mixed,Parcel saya sampai on time. Packaging kemas.
+R035,English,The package was expensive. Thank you!
+R036,Mixed,Parcel saya lambat sampai. Will beli lagi.
+R037,Mixed,Barang saya okay saja. Service laju. demo@example.org
+R038,Mixed,Order ini looks good. Packaging kemas.
+R039,Malay,Barang ini rosak sedikit. Harga RM25.
+R040,English,My order arrived early. Great service.
+R041,English,The package arrived early. Please call me.
+R042,Mixed,Barang saya sampai on time. Seller baik.
+R043,Malay,Bungkusan saya agak mahal. Anak-anak suka 😊
+R044,Mixed,Order ini okay saja. Service laju.
+R045,Mixed,Hadiah ini looks good. Service laju.
+R046,Mixed,Order ini okay saja. Seller baik.
+R047,Mixed,Parcel saya sangat nice. Service laju.
+R048,English,My order was excellent. Please call me.
+R049,Malay,Pesanan kedua sampai awal. Sila hubungi saya.
+R050,Mixed,Order ini lambat sampai. Will beli lagi.
+R051,Malay,Barang ini sampai awal. Saya akan beli lagi.
+R052,Malay,Barang ini sangat baik. Terima kasih!
+R053,Mixed,Order ini okay saja. Seller baik.
+R054,Malay,Bungkusan saya rosak sedikit. Sila hubungi saya.
+R055,English,The package was expensive. Worth RM25.
+R056,Malay,Barang ini sampai awal. Anak-anak suka 😊
+R057,English,The replacement was expensive. Worth RM25.
+R058,Mixed,Barang saya sampai on time. Thanks ya! https://example.org
+R059,English,This product arrived early. Please call me.
+R060,Malay,Bungkusan saya rosak sedikit. Anak-anak suka 😊
+R061,Malay,Produk ini agak mahal. Harga RM25.
+R062,English,The package arrived early. Worth RM25.
+R063,Mixed,Barang saya sampai on time. Service laju.
+R064,Malay,Barang ini agak mahal. Saya akan beli lagi.
+R065,English,The replacement was expensive. Please call me.
+R066,English,My order was excellent. Worth RM25.
+R067,Malay,Produk ini sangat baik. Anak-anak suka 😊
+R068,English,The replacement arrived late. Worth RM25.
+R069,Malay,Bungkusan saya sangat baik. Saya akan beli lagi.
+R070,Malay,Barang ini sangat baik. Terima kasih!
+R071,Malay,Produk ini rosak sedikit. Sila hubungi saya.
+R072,Malay,Barang ini rosak sedikit. Terima kasih!
+R073,Malay,Barang ini rosak sedikit. Terima kasih!
+R074,Mixed,Order ini sangat nice. Thanks ya! demo@example.org
+R075,Mixed,Order ini lambat sampai. Service laju.
+R076,Malay,Barang ini kurang memuaskan. Sila hubungi saya.
+R077,Mixed,Parcel saya okay saja. Will beli lagi.
+R078,Mixed,Parcel saya looks good. Packaging kemas.
+R079,English,The package was damaged. Worth RM25.
+R080,English,My order arrived early. Worth RM25.
+R081,Mixed,Barang saya sampai on time. Service laju.
+R082,Malay,Pesanan kedua agak mahal. Harga RM25.
+R083,Malay,Bungkusan saya sangat baik. Harga RM25.
+R084,Malay,Produk ini rosak sedikit. Harga RM25.
+R085,Mixed,Barang saya lambat sampai. Packaging kemas.
+R086,Mixed,Barang saya looks good. Packaging kemas.
+R087,Malay,Barang ini rosak sedikit. Saya akan beli lagi. https://example.org
+R088,English,This product arrived late. Please call me.
+R089,Mixed,Parcel saya looks good. Packaging kemas.
+R090,Mixed,Hadiah ini okay saja. Thanks ya!
+R091,Malay,Produk ini sangat baik. Terima kasih!
+R092,Malay,Pesanan kedua agak mahal. Harga RM25.
+R093,Malay,Produk ini rosak sedikit. Anak-anak suka 😊
+R094,Mixed,Barang saya sampai on time. Thanks ya!
+R095,Mixed,Order ini lambat sampai. Thanks ya!
+R096,English,The package was expensive. Please call me.
+R097,Malay,Pesanan kedua sangat baik. Terima kasih!
+R098,English,The package was excellent. Thank you!
+R099,English,The replacement arrived late. Please call me.
+R100,Malay,
+R101,Malay,Bungkusan saya sangat baik. Anak-anak suka 😊
+R102,Mixed,Order ini okay saja. Will beli lagi.
+R103,Mixed,Barang saya sangat nice. Thanks ya!
+R104,English,The package was excellent. Worth RM25.
+R105,English,This product was excellent. Please call me.
+R106,Malay,Bungkusan saya kurang memuaskan. Harga RM25.
+R107,English,My order was damaged. Great service.
+R108,Mixed,Hadiah ini lambat sampai. Packaging kemas.
+R109,Malay,Barang ini sangat baik. Saya akan beli lagi.
+R110,Mixed,Parcel saya sampai on time. Thanks ya!
+R111,Mixed,Hadiah ini okay saja. Packaging kemas. demo@example.org
+R112,English,My order was expensive. I'm satisfied.
+R113,Malay,Pesanan kedua sampai awal. Anak-anak suka 😊
+R114,Malay,Bungkusan saya sangat baik. Anak-anak suka 😊
+R115,Malay,Pesanan kedua rosak sedikit. Harga RM25.
+R116,Mixed,Barang saya okay saja. Service laju. https://example.org
+R117,English,The replacement was damaged. Worth RM25.
+R118,Mixed,Parcel saya lambat sampai. Will beli lagi.
+R119,Malay,Produk ini kurang memuaskan. Saya akan beli lagi.
+R120,Mixed,Parcel saya sangat nice. Service laju.
+R121,Malay,Pesanan kedua sangat baik. Saya akan beli lagi.
+R122,English,This product was expensive. Worth RM25.
+R123,English,The package arrived late. Worth RM25.
+R124,Mixed,Order ini sampai on time. Packaging kemas.
+R125,Mixed,Parcel saya sampai on time. Will beli lagi.
+R126,Mixed,Parcel saya looks good. Will beli lagi.
+R127,Malay,Barang ini sampai awal. Saya akan beli lagi.
+R128,English,My order was expensive. Worth RM25.
+R129,Mixed,Order ini sangat nice. Seller baik.
+R130,English,The package was excellent. Thank you!
+R131,Malay,Produk ini agak mahal. Saya akan beli lagi.
+R132,Mixed,Hadiah ini sampai on time. Service laju.
+R133,Malay,Barang ini kurang memuaskan. Saya akan beli lagi.
+R134,English,This product was expensive. I'm satisfied.
+R135,Mixed,Hadiah ini lambat sampai. Seller baik.
+R136,Malay,Produk ini kurang memuaskan. Harga RM25.
+R137,Malay,Pesanan kedua rosak sedikit. Anak-anak suka 😊
+R138,Mixed,Order ini okay saja. Seller baik.
+R139,Malay,Pesanan kedua agak mahal. Harga RM25.
+R140,English,This product arrived late. Thank you!
+R141,Malay,Bungkusan saya agak mahal. Anak-anak suka 😊
+R142,Mixed,Order ini looks good. Thanks ya!
+R143,English,The replacement was damaged. I'm satisfied.
+R144,English,The replacement arrived early. Please call me.
+R145,English,The replacement arrived late. Thank you! https://example.org
+R146,Mixed,Hadiah ini sangat nice. Thanks ya!
+R147,English,This product was expensive. Worth RM25.
+R148,Mixed,Order ini sangat nice. Will beli lagi. demo@example.org
+R149,English,The replacement was expensive. Thank you!
+R150,English,This product was expensive. Please call me.
+R151,English,The package arrived late. I'm satisfied.
+R152,Malay,Produk ini rosak sedikit. Sila hubungi saya.
+R153,Mixed,Barang saya sampai on time. Seller baik.
+R154,Malay,Produk ini agak mahal. Terima kasih!
+R155,English,The replacement was damaged. Please call me.
+R156,English,This product was damaged. Worth RM25.
+R157,English,The replacement was damaged. Thank you!
+R158,English,My order arrived late. Thank you!
+R159,English,The package arrived early. Thank you!
+R160,Malay,Bungkusan saya agak mahal. Terima kasih!
+R161,Mixed,Order ini looks good. Will beli lagi.
+R162,English,My order arrived late. Please call me.
+R163,English,This product was damaged. Please call me.
+R164,Mixed,Barang saya looks good. Packaging kemas.
+R165,Malay,Barang ini sangat baik. Sila hubungi saya.
+R166,Mixed,Hadiah ini sangat nice. Will beli lagi.
+R167,Malay,Bungkusan saya sampai awal. Harga RM25.
+R168,Mixed,Barang saya lambat sampai. Thanks ya!
+R169,English,The replacement was damaged. Thank you!
+R170,Mixed,Parcel saya sampai on time. Seller baik.
+R171,English,My order was expensive. Great service.
+R172,Mixed,Hadiah ini looks good. Seller baik.
+R173,Malay,Pesanan kedua rosak sedikit. Sila hubungi saya.
+R174,English,The replacement was expensive. I'm satisfied. https://example.org
+R175,English,This product was excellent. Thank you!
+R176,English,The replacement was excellent. Worth RM25.
+R177,Mixed,Hadiah ini okay saja. Thanks ya!
+R178,English,This product was excellent. Worth RM25.
+R179,Malay,Pesanan kedua sangat baik. Harga RM25.
+R180,English,This product arrived late. Thank you!
+R181,Mixed,Order ini sampai on time. Will beli lagi.
+R182,Mixed,Hadiah ini sangat nice. Service laju.
+R183,Malay,Produk ini kurang memuaskan. Anak-anak suka 😊
+R184,Malay,Barang ini sangat baik. Saya akan beli lagi.
+R185,English,The package was damaged. I'm satisfied. demo@example.org
+R186,English,The replacement arrived late. I'm satisfied.
+R187,English,The replacement arrived late. Great service.
+R188,English,The replacement was damaged. Great service.
+R189,English,The package arrived early. Please call me.
+R190,English,My order arrived late. Please call me.
+R191,Malay,Bungkusan saya kurang memuaskan. Harga RM25.
+R192,Mixed,Parcel saya sampai on time. Will beli lagi.
+R193,English,The package was damaged. Please call me.
+R194,English,My order arrived late. Please call me.
+R195,English,My order arrived early. I'm satisfied.
+R196,English,The package was expensive. Thank you!
+R197,Malay,Pesanan kedua kurang memuaskan. Anak-anak suka 😊
+R198,English,This product was excellent. Thank you!
+R199,English,The replacement arrived early. Thank you!
+R200,English,
+R201,Mixed,Barang saya looks good. Will beli lagi.
+R202,Mixed,Parcel saya sampai on time. Will beli lagi.
+R203,Malay,Produk ini rosak sedikit. Sila hubungi saya. https://example.org
+R204,Mixed,Order ini lambat sampai. Seller baik.
+R205,English,The replacement was damaged. I'm satisfied.
+R206,English,This product arrived late. I'm satisfied.
+R207,Malay,Barang ini agak mahal. Saya akan beli lagi.
+R208,English,My order was excellent. Please call me.
+R209,Malay,Barang ini agak mahal. Terima kasih!
+R210,English,The replacement arrived late. Worth RM25.
+R211,English,My order was excellent. Great service.
+R212,Mixed,Parcel saya sangat nice. Thanks ya!
+R213,Mixed,Order ini okay saja. Service laju.
+R214,Mixed,Order ini sangat nice. Thanks ya!
+R215,Mixed,Order ini looks good. Packaging kemas.
+R216,Malay,Barang ini sampai awal. Saya akan beli lagi.
+R217,English,This product was expensive. Thank you!
+R218,English,This product was expensive. Great service.
+R219,Mixed,Hadiah ini sangat nice. Thanks ya!
+R220,Mixed,Barang saya sangat nice. Packaging kemas.
+R221,Mixed,Parcel saya sampai on time. Thanks ya!
+R222,Malay,Barang ini sangat baik. Sila hubungi saya. demo@example.org
+R223,Malay,Bungkusan saya kurang memuaskan. Sila hubungi saya.
+R224,Mixed,Hadiah ini okay saja. Will beli lagi.
+R225,Mixed,Hadiah ini sangat nice. Thanks ya!
+R226,English,This product was expensive. Great service.
+R227,English,My order was excellent. Great service.
+R228,English,The replacement was damaged. Worth RM25.
+R229,Mixed,Barang saya sangat nice. Thanks ya!
+R230,English,This product was damaged. Thank you!
+R231,English,My order arrived late. Worth RM25.
+R232,English,My order was excellent. I'm satisfied. https://example.org
+R233,English,The replacement was expensive. Thank you!
+R234,Malay,Pesanan kedua rosak sedikit. Saya akan beli lagi.
+R235,English,The replacement was expensive. Thank you!
+R236,Malay,Bungkusan saya agak mahal. Harga RM25.
+R237,Mixed,Barang saya lambat sampai. Seller baik.
+R238,Malay,Bungkusan saya sampai awal. Anak-anak suka 😊
+R239,Malay,Bungkusan saya kurang memuaskan. Harga RM25.
+R240,Mixed,Parcel saya sangat nice. Seller baik.
+R241,English,The package was expensive. I'm satisfied.
+R242,Malay,Produk ini agak mahal. Sila hubungi saya.
+R243,Mixed,Order ini sampai on time. Packaging kemas.
+R244,English,This product arrived late. Great service.
+R245,Malay,Pesanan kedua sangat baik. Sila hubungi saya.
+R246,Mixed,Hadiah ini looks good. Seller baik.
+R247,Mixed,Hadiah ini okay saja. Packaging kemas.
+R248,Mixed,Hadiah ini sangat nice. Packaging kemas.
+R249,Malay,Bungkusan saya rosak sedikit. Anak-anak suka 😊
+R250,Malay,Produk ini sampai awal. Harga RM25.
+R251,Mixed,Hadiah ini sangat nice. Seller baik.
+R252,Mixed,Order ini sangat nice. Thanks ya!
+R253,Malay,Pesanan kedua sampai awal. Anak-anak suka 😊
+R254,Malay,Produk ini sampai awal. Saya akan beli lagi.
+R255,English,The package arrived early. Worth RM25.
+R256,English,This product arrived late. Worth RM25.
+R257,Mixed,Barang saya okay saja. Service laju.
+R258,English,This product was expensive. I'm satisfied.
+R259,Malay,Barang ini agak mahal. Harga RM25. demo@example.org
+R260,Malay,Barang ini kurang memuaskan. Terima kasih!
+R261,Mixed,Barang saya sangat nice. Will beli lagi. https://example.org
+R262,Mixed,Parcel saya sampai on time. Thanks ya!
+R263,English,My order was damaged. Great service.
+R264,English,The replacement was excellent. Please call me.
+R265,Mixed,Hadiah ini lambat sampai. Will beli lagi.
+R266,Malay,Bungkusan saya sampai awal. Sila hubungi saya.
+R267,English,The package was expensive. I'm satisfied.
+R268,Malay,Bungkusan saya kurang memuaskan. Harga RM25.
+R269,English,This product arrived early. Worth RM25.
+R270,English,The package arrived early. Worth RM25.
+R271,English,This product was expensive. Great service.
+R272,English,This product was excellent. Worth RM25.
+R273,English,My order was excellent. Worth RM25.
+R274,Mixed,Parcel saya lambat sampai. Packaging kemas.
+R275,Mixed,Parcel saya sampai on time. Seller baik.
+R276,English,My order arrived late. Thank you!
+R277,Mixed,Hadiah ini okay saja. Will beli lagi.
+R278,Mixed,Parcel saya looks good. Will beli lagi.
+R279,Mixed,Parcel saya looks good. Thanks ya!
+R280,Mixed,Barang saya okay saja. Seller baik.
+R281,Malay,Pesanan kedua agak mahal. Terima kasih!
+R282,English,This product was expensive. Please call me.
+R283,Malay,Bungkusan saya rosak sedikit. Harga RM25.
+R284,Mixed,Parcel saya looks good. Packaging kemas.
+R285,English,This product was damaged. Thank you!
+R286,English,My order was excellent. Please call me.
+R287,Mixed,Hadiah ini lambat sampai. Packaging kemas.
+R288,Malay,Produk ini sampai awal. Harga RM25.
+R289,Mixed,Barang saya sangat nice. Packaging kemas.
+R290,Mixed,Parcel saya lambat sampai. Seller baik. https://example.org
+R291,Mixed,Parcel saya sampai on time. Will beli lagi.
+R292,English,My order arrived late. I'm satisfied.
+R293,English,The package arrived early. Worth RM25.
+R294,Mixed,Parcel saya sangat nice. Thanks ya!
+R295,Malay,Barang ini sampai awal. Harga RM25.
+R296,English,My order arrived early. Please call me. demo@example.org
+R297,Mixed,Order ini sangat nice. Seller baik.
+R298,English,The replacement arrived late. Please call me.
+R299,English,My order was expensive. I'm satisfied.
+R300,English,
+R301,Malay,Produk ini kurang memuaskan. Saya akan beli lagi.
+R302,English,My order was damaged. I'm satisfied.
+R303,Mixed,Parcel saya sampai on time. Seller baik.
+R304,English,The package arrived early. Worth RM25.
+R305,Malay,Bungkusan saya rosak sedikit. Terima kasih!
+R306,Malay,Pesanan kedua agak mahal. Saya akan beli lagi.
+R307,Mixed,Order ini sampai on time. Service laju.
+R308,Malay,Bungkusan saya agak mahal. Harga RM25.
+R309,Malay,Barang ini sangat baik. Saya akan beli lagi.
+R310,Malay,Pesanan kedua agak mahal. Terima kasih!
+R311,Mixed,Barang saya looks good. Thanks ya!
+R312,English,The package arrived late. Great service.
+R313,Malay,Bungkusan saya sangat baik. Terima kasih!
+R314,Malay,Produk ini rosak sedikit. Terima kasih!
+R315,Mixed,Barang saya sangat nice. Seller baik.
+R316,English,My order was expensive. I'm satisfied.
+R317,Malay,Barang ini rosak sedikit. Harga RM25.
+R318,English,My order arrived early. Worth RM25.
+R319,English,The replacement arrived early. Worth RM25. https://example.org
+R320,Mixed,Hadiah ini sampai on time. Thanks ya!
+R321,English,The package arrived early. Please call me.
+R322,English,This product was expensive. I'm satisfied.
+R323,Mixed,Parcel saya sangat nice. Service laju.
+R324,Mixed,Hadiah ini sampai on time. Thanks ya!
+R325,Mixed,Order ini sangat nice. Seller baik.
+R326,Malay,Produk ini sangat baik. Anak-anak suka 😊
+R327,English,The replacement arrived early. Great service.
+R328,English,This product was damaged. Great service.
+R329,Malay,Produk ini sampai awal. Terima kasih!
+R330,Malay,Barang ini kurang memuaskan. Terima kasih!
+R331,Mixed,Parcel saya looks good. Service laju.
+R332,Malay,Pesanan kedua sampai awal. Anak-anak suka 😊
+R333,English,The replacement arrived early. Great service. demo@example.org
+R334,Mixed,Parcel saya okay saja. Thanks ya!
+R335,Mixed,Order ini looks good. Seller baik.
+R336,Malay,Barang ini sangat baik. Sila hubungi saya.
+R337,English,My order was damaged. I'm satisfied.
+R338,Malay,Produk ini rosak sedikit. Sila hubungi saya.
+R339,Mixed,Barang saya lambat sampai. Packaging kemas.
+R340,Malay,Bungkusan saya sangat baik. Harga RM25.
+R341,English,This product arrived early. Please call me.
+R342,Malay,Produk ini sampai awal. Saya akan beli lagi.
+R343,Mixed,Barang saya sampai on time. Service laju.
+R344,Malay,Produk ini kurang memuaskan. Anak-anak suka 😊
+R345,English,The package was damaged. Great service.
+R346,Mixed,Parcel saya lambat sampai. Service laju.
+R347,Malay,Barang ini agak mahal. Saya akan beli lagi.
+R348,Mixed,Barang saya sampai on time. Packaging kemas. https://example.org
+R349,English,The replacement was expensive. I'm satisfied.
+R350,English,The replacement was damaged. Please call me.
+R351,Mixed,Barang saya okay saja. Seller baik.
+R352,Malay,Pesanan kedua rosak sedikit. Anak-anak suka 😊
+R353,Mixed,Parcel saya sampai on time. Will beli lagi.
+R354,English,My order arrived early. Please call me.
+R355,English,The package was excellent. Great service.
+R356,English,This product arrived early. Thank you!
+R357,English,The replacement was excellent. Please call me.
+R358,English,The package arrived late. I'm satisfied.
+R359,Mixed,Parcel saya sampai on time. Seller baik.
+R360,Mixed,Barang saya sangat nice. Thanks ya!
+R361,English,My order was damaged. I'm satisfied.
+R362,English,The replacement was expensive. Great service.
+R363,Malay,Produk ini sampai awal. Harga RM25.
+R364,Malay,Produk ini sangat baik. Terima kasih!
+R365,English,My order was excellent. Worth RM25.
+R366,Mixed,Hadiah ini lambat sampai. Thanks ya!
+R367,English,This product was damaged. Please call me.
+R368,English,The package arrived early. I'm satisfied.
+R369,Mixed,Barang saya lambat sampai. Service laju.
+R370,Malay,Pesanan kedua sangat baik. Saya akan beli lagi. demo@example.org
+R371,Malay,Barang ini agak mahal. Harga RM25.
+R372,Malay,Bungkusan saya rosak sedikit. Saya akan beli lagi.
+R373,Mixed,Barang saya looks good. Seller baik.
+R374,English,The replacement arrived late. I'm satisfied.
+R375,English,This product was excellent. Worth RM25.
+R376,Malay,Produk ini kurang memuaskan. Harga RM25.
+R377,English,My order was damaged. I'm satisfied. https://example.org
+R378,Malay,Pesanan kedua kurang memuaskan. Anak-anak suka 😊
+R379,Malay,Barang ini sangat baik. Harga RM25.
+R380,Malay,Barang ini rosak sedikit. Sila hubungi saya.
+R381,Mixed,Hadiah ini sangat nice. Service laju.
+R382,Mixed,Barang saya sangat nice. Service laju.
+R383,Mixed,Order ini okay saja. Service laju.
+R384,English,The package arrived early. Worth RM25.
+R385,Malay,Pesanan kedua sampai awal. Sila hubungi saya.
+R386,Mixed,Order ini sampai on time. Will beli lagi.
+R387,Mixed,Hadiah ini sangat nice. Service laju.
+R388,Mixed,Order ini okay saja. Packaging kemas.
+R389,English,The replacement was expensive. Great service.
+R390,Mixed,Barang saya okay saja. Thanks ya!
+R391,English,My order arrived late. Worth RM25.
+R392,English,This product arrived late. Please call me.
+R393,English,My order arrived late. Please call me.
+R394,English,This product was expensive. Please call me.
+R395,Mixed,Barang saya okay saja. Service laju.
+R396,English,This product was excellent. I'm satisfied.
+R397,Malay,Produk ini rosak sedikit. Harga RM25.
+R398,Malay,Pesanan kedua sangat baik. Saya akan beli lagi.
+R399,Malay,Pesanan kedua kurang memuaskan. Saya akan beli lagi.
+R400,Malay,
+R401,English,My order arrived late. I'm satisfied.
+R402,Mixed,Barang saya okay saja. Service laju.
+R403,Malay,Produk ini agak mahal. Saya akan beli lagi.
+R404,Malay,Bungkusan saya kurang memuaskan. Terima kasih!
+R405,English,This product was excellent. Worth RM25.
+R406,Mixed,Parcel saya sangat nice. Will beli lagi. https://example.org
+R407,Mixed,Order ini okay saja. Seller baik. demo@example.org
+R408,Malay,Pesanan kedua rosak sedikit. Anak-anak suka 😊
+R409,English,This product was expensive. I'm satisfied.
+R410,Mixed,Hadiah ini looks good. Will beli lagi.
+R411,Mixed,Order ini okay saja. Thanks ya!
+R412,Mixed,Hadiah ini okay saja. Service laju.
+R413,Malay,Barang ini sangat baik. Terima kasih!
+R414,Malay,Pesanan kedua kurang memuaskan. Sila hubungi saya.
+R415,Malay,Produk ini sampai awal. Saya akan beli lagi.
+R416,English,This product arrived early. Worth RM25.
+R417,Malay,Produk ini rosak sedikit. Harga RM25.
+R418,Malay,Produk ini sampai awal. Harga RM25.
+R419,Malay,Barang ini sangat baik. Terima kasih!
+R420,Mixed,Parcel saya looks good. Will beli lagi.
+R421,Malay,Pesanan kedua kurang memuaskan. Saya akan beli lagi.
+R422,Mixed,Hadiah ini sangat nice. Service laju.
+R423,Malay,Barang ini sampai awal. Harga RM25.
+R424,Malay,Bungkusan saya rosak sedikit. Sila hubungi saya.
+R425,Mixed,Hadiah ini sampai on time. Packaging kemas.
+R426,Malay,Pesanan kedua sampai awal. Terima kasih!
+R427,Malay,Produk ini rosak sedikit. Anak-anak suka 😊
+R428,Malay,Barang ini kurang memuaskan. Sila hubungi saya.
+R429,Mixed,Barang saya lambat sampai. Service laju.
+R430,Malay,Bungkusan saya sangat baik. Anak-anak suka 😊
+R431,Malay,Pesanan kedua agak mahal. Sila hubungi saya.
+R432,English,The package arrived early. I'm satisfied.
+R433,English,My order arrived late. I'm satisfied.
+R434,Mixed,Barang saya sangat nice. Seller baik.
+R435,Malay,Produk ini sangat baik. Harga RM25. https://example.org
+R436,Mixed,Barang saya okay saja. Thanks ya!
+R437,English,The package arrived early. I'm satisfied.
+R438,Mixed,Parcel saya looks good. Thanks ya!
+R439,English,This product was excellent. Worth RM25.
+R440,Mixed,Hadiah ini looks good. Will beli lagi.
+R441,Malay,Produk ini sampai awal. Harga RM25.
+R442,Malay,Barang ini agak mahal. Terima kasih!
+R443,English,This product arrived late. Worth RM25.
+R444,Mixed,Hadiah ini okay saja. Thanks ya! demo@example.org
+R445,Mixed,Order ini okay saja. Packaging kemas.
+R446,Malay,Pesanan kedua sangat baik. Terima kasih!
+R447,English,The replacement was expensive. Worth RM25.
+R448,English,This product was excellent. Worth RM25.
+R449,Mixed,Hadiah ini okay saja. Service laju.
+R450,English,My order was expensive. Thank you!
+R451,English,The package arrived late. Great service.
+R452,English,My order arrived early. Great service.
+R453,Mixed,Parcel saya okay saja. Seller baik.
+R454,Mixed,Hadiah ini looks good. Seller baik.
+R455,English,The replacement arrived early. Great service.
+R456,Mixed,Hadiah ini okay saja. Thanks ya!
+R457,Malay,Produk ini sangat baik. Sila hubungi saya.
+R458,Mixed,Order ini sampai on time. Will beli lagi.
+R459,Mixed,Hadiah ini sampai on time. Will beli lagi.
+R460,Malay,Bungkusan saya sangat baik. Harga RM25.
+R461,English,My order arrived late. Please call me.
+R462,Mixed,Hadiah ini okay saja. Packaging kemas.
+R463,English,My order arrived late. Please call me.
+R464,Mixed,Parcel saya sangat nice. Packaging kemas. https://example.org
+R465,Mixed,Parcel saya looks good. Thanks ya!
+R466,Malay,Bungkusan saya kurang memuaskan. Sila hubungi saya.
+R467,English,My order was damaged. Great service.
+R468,Mixed,Hadiah ini looks good. Service laju.
+R469,English,The replacement was excellent. Thank you!
+R470,Malay,Barang ini kurang memuaskan. Saya akan beli lagi.
+R471,Mixed,Hadiah ini sampai on time. Packaging kemas.
+R472,Mixed,Parcel saya sampai on time. Service laju.
+R473,Mixed,Parcel saya okay saja. Will beli lagi.
+R474,Mixed,Order ini okay saja. Service laju.
+R475,Malay,Barang ini agak mahal. Saya akan beli lagi.
+R476,Malay,Produk ini sampai awal. Harga RM25.
+R477,Mixed,Parcel saya sangat nice. Service laju.
+R478,Malay,Barang ini sampai awal. Harga RM25.
+R479,English,The replacement arrived late. Worth RM25.
+R480,English,My order was excellent. Great service.
+R481,Mixed,Barang saya sangat nice. Seller baik. demo@example.org
+R482,Mixed,Parcel saya looks good. Service laju.
+R483,Mixed,Order ini looks good. Seller baik.
+R484,Mixed,Barang saya sampai on time. Service laju.
+R485,Malay,Pesanan kedua agak mahal. Saya akan beli lagi.
+R486,English,The package was damaged. I'm satisfied.
+R487,English,My order was damaged. Please call me.
+R488,Mixed,Parcel saya looks good. Packaging kemas.
+R489,Mixed,Barang saya lambat sampai. Will beli lagi.
+R490,Mixed,Order ini looks good. Service laju.
+R491,Mixed,Parcel saya lambat sampai. Thanks ya!
+R492,Malay,Barang ini sampai awal. Sila hubungi saya.
+R493,English,The package arrived late. Worth RM25. https://example.org
+R494,Mixed,Barang saya sangat nice. Service laju.
+R495,English,This product was expensive. Please call me.
+R496,Mixed,Hadiah ini okay saja. Seller baik.
+R497,Malay,Barang ini agak mahal. Anak-anak suka 😊
+R498,English,The replacement was expensive. Please call me.
+R499,English,The package was damaged. Great service.
+R500,Mixed,

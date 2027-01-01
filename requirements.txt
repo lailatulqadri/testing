@@ -1,3 +1,5 @@
-pandas
-streamlit
-matplotlib
+pandas==2.2.3
+streamlit==1.52.2
+matplotlib==3.10.8
+scikit-learn==1.8.0
+plotly==6.5.0
